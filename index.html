@@ -1,0 +1,1468 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>신우 한자 7급 쏙쏙</title>
+<meta name="description" content="한자 7급 배정한자 150자 학습 · 퀴즈 · 기출형 모의고사">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="신우 한자 7급 쏙쏙">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:title" content="신우 한자 7급 쏙쏙">
+<meta property="og:description" content="한자 7급 배정한자 150자 학습 · 퀴즈 · 기출형 모의고사">
+<meta name="theme-color" content="#FFF9F0">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@700&family=Jua&display=swap">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E漢%3C/text%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #FFF9F0;
+    --surface: #FFFFFF;
+    --surface-soft: #FFF1DF;
+    --ink: #23201B;
+    --ink-muted: #6C6459;
+    --line: #EEDFCC;
+    --accent: #E86F3A;
+    --accent-dark: #C85220;
+    --accent-soft: #FFE4D6;
+    --ok: #2A9D6F;
+    --ok-soft: #DCF5EA;
+    --warn: #D9534F;
+    --warn-soft: #FDE4E3;
+    --gold: #F2B705;
+    --gold-soft: #FFF5CC;
+    --navy: #2D4059;
+    --shadow: 0 6px 20px rgba(60, 40, 15, 0.08);
+    --radius: 20px;
+  }
+
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #1B1814;
+      --surface: #27221C;
+      --surface-soft: #332B23;
+      --ink: #F7F1E8;
+      --ink-muted: #B8AE9F;
+      --line: #3F362C;
+      --accent: #FF8752;
+      --accent-dark: #E86F3A;
+      --accent-soft: #4A2B1D;
+      --ok: #4DC492;
+      --ok-soft: #1B3A2E;
+      --warn: #F07672;
+      --warn-soft: #452221;
+      --gold: #FFD043;
+      --gold-soft: #403414;
+      --navy: #8FB3DF;
+      --shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+    }
+  }
+
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    min-height: 100%;
+    overflow-x: hidden;
+  }
+
+  .app {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 16px 16px calc(92px + env(safe-area-inset-bottom));
+  }
+
+  /* Header */
+  .top-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+  }
+  .brand h1 {
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 26px;
+    font-weight: 400;
+    margin: 0;
+    letter-spacing: -0.01em;
+    color: var(--ink);
+  }
+  .brand .sub {
+    font-size: 13px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+  }
+  .star-pill {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    background: var(--gold-soft);
+    color: var(--ink);
+    border: 1.5px solid var(--gold);
+    border-radius: 999px;
+    padding: 8px 14px;
+    font-family: Jua, sans-serif;
+    font-size: 17px;
+    white-space: nowrap;
+  }
+  .who-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    margin-bottom: 12px;
+  }
+  .who-btn {
+    min-height: 44px;
+    border-radius: 14px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-muted);
+    font-family: Jua, sans-serif;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+  }
+  .who-btn.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  @media (prefers-color-scheme: dark) {
+    .who-btn.active { color: #1B1814; }
+  }
+
+  /* Progress strip */
+  .progress-card {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+  .progress-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 8px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .progress-row .num {
+    font-family: Jua, sans-serif;
+    color: var(--accent);
+    font-size: 18px;
+  }
+  .bar-track {
+    height: 12px;
+    background: var(--surface-soft);
+    border-radius: 999px;
+    overflow: hidden;
+  }
+  .bar-fill {
+    height: 100%;
+    background: linear-gradient(90deg, #F2B705, var(--accent));
+    border-radius: 999px;
+    transition: width 0.35s ease;
+    width: 0%;
+  }
+
+  /* Bottom / Top Tabs */
+  .tabs {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 18px;
+    padding: 6px;
+    margin-bottom: 16px;
+    box-shadow: var(--shadow);
+  }
+  .tab-btn {
+    min-height: 46px;
+    border: none;
+    background: transparent;
+    color: var(--ink-muted);
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 14.5px;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: all 0.15s ease;
+    padding: 0 4px;
+    white-space: nowrap;
+  }
+  .tab-btn.active {
+    background: var(--accent);
+    color: #fff;
+  }
+
+  .panel { display: none; }
+  .panel.active { display: block; }
+
+  /* Filter chips */
+  .chip-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 14px;
+  }
+  .chip {
+    min-height: 40px;
+    padding: 0 14px;
+    border-radius: 999px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .chip.active {
+    background: var(--navy);
+    color: #fff;
+    border-color: var(--navy);
+  }
+  @media (prefers-color-scheme: dark) {
+    .chip.active { color: #1B1814; }
+  }
+
+  /* Flashcard */
+  .flash-wrap {
+    perspective: 1000px;
+    margin-bottom: 14px;
+  }
+  .flashcard {
+    width: 100%;
+    min-height: 290px;
+    background: var(--surface);
+    border: 2px solid var(--line);
+    border-radius: 26px;
+    box-shadow: var(--shadow);
+    padding: 24px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    cursor: pointer;
+    position: relative;
+    transition: transform 0.12s ease, border-color 0.2s ease;
+    user-select: none;
+  }
+  .flashcard:active { transform: scale(0.985); }
+  .flashcard.learned { border-color: var(--ok); }
+  .card-badge {
+    position: absolute;
+    top: 14px;
+    left: 16px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--surface-soft);
+    color: var(--ink-muted);
+  }
+  .card-stamp {
+    position: absolute;
+    top: 12px;
+    right: 16px;
+    font-family: Jua, sans-serif;
+    font-size: 14px;
+    padding: 4px 10px;
+    border-radius: 999px;
+    background: var(--ok-soft);
+    color: var(--ok);
+    border: 1.5px solid var(--ok);
+    display: none;
+  }
+  .flashcard.learned .card-stamp { display: inline-block; }
+
+  .hanja-big {
+    font-family: Hahmlet, "Noto Serif CJK KR", serif;
+    font-size: 112px;
+    line-height: 1.05;
+    font-weight: 700;
+    color: var(--ink);
+    margin: 6px 0 8px;
+  }
+  .tap-hint {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin-top: 8px;
+  }
+  .back-info {
+    display: none;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .flashcard.flipped .front-hint { display: none; }
+  .flashcard.flipped .back-info { display: flex; }
+  .flashcard.flipped .hanja-big { font-size: 74px; margin: 2px 0 4px; }
+
+  .huneum {
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 32px;
+    color: var(--accent);
+    margin: 4px 0;
+  }
+  .meta {
+    font-size: 14px;
+    color: var(--ink-muted);
+    margin-bottom: 12px;
+  }
+  .examples {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    width: 100%;
+  }
+  .ex-pill {
+    background: var(--surface-soft);
+    border-radius: 12px;
+    padding: 8px 12px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--ink);
+  }
+  .ex-pill span {
+    color: var(--ink-muted);
+    font-weight: 400;
+    margin-left: 4px;
+  }
+
+  /* Controls */
+  .ctrl-row {
+    display: grid;
+    grid-template-columns: 1fr 1.4fr 1fr;
+    gap: 10px;
+    margin-bottom: 18px;
+  }
+  .btn {
+    min-height: 50px;
+    border-radius: 16px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+    transition: transform 0.1s ease, background 0.15s ease;
+  }
+  .btn:active { transform: scale(0.97); }
+  .btn-primary {
+    background: var(--accent);
+    color: #fff;
+    border-color: var(--accent);
+  }
+  .btn-ok {
+    background: var(--ok);
+    color: #fff;
+    border-color: var(--ok);
+  }
+
+  /* Grid list of hanja */
+  .section-title {
+    font-family: Jua, sans-serif;
+    font-size: 18px;
+    margin: 10px 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .section-title span {
+    font-family: Pretendard, sans-serif;
+    font-size: 13px;
+    color: var(--ink-muted);
+    font-weight: 500;
+  }
+  .hanja-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 8px;
+  }
+  @media (min-width: 600px) {
+    .hanja-grid { grid-template-columns: repeat(10, 1fr); }
+  }
+  .mini-tile {
+    min-height: 56px;
+    border-radius: 14px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    padding: 4px 2px;
+    position: relative;
+  }
+  .mini-tile .ch {
+    font-family: Hahmlet, "Noto Serif CJK KR", serif;
+    font-size: 24px;
+    font-weight: 700;
+    line-height: 1.1;
+  }
+  .mini-tile .hm {
+    font-size: 10px;
+    color: var(--ink-muted);
+    margin-top: 2px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 100%;
+  }
+  .mini-tile.learned {
+    background: var(--ok-soft);
+    border-color: var(--ok);
+  }
+  .mini-tile.current {
+    border-color: var(--accent);
+    box-shadow: 0 0 0 2px var(--accent-soft);
+  }
+  .mini-tile.wrong::after {
+    content: "";
+    position: absolute;
+    top: 4px;
+    right: 4px;
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--warn);
+  }
+
+  /* Quiz */
+  .quiz-card {
+    background: var(--surface);
+    border: 2px solid var(--line);
+    border-radius: 26px;
+    padding: 22px 18px;
+    box-shadow: var(--shadow);
+    text-align: center;
+  }
+  .quiz-meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--ink-muted);
+    margin-bottom: 10px;
+  }
+  .quiz-hanja {
+    font-family: Hahmlet, "Noto Serif CJK KR", serif;
+    font-size: 98px;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 12px 0 6px;
+  }
+  .quiz-q {
+    font-size: 16px;
+    color: var(--ink-muted);
+    margin-bottom: 18px;
+  }
+  .options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+  }
+  .opt-btn {
+    min-height: 60px;
+    padding: 10px;
+    border-radius: 16px;
+    border: 2px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 20px;
+    cursor: pointer;
+    transition: all 0.12s ease;
+  }
+  .opt-btn:active { transform: scale(0.97); }
+  .opt-btn.correct {
+    background: var(--ok-soft);
+    border-color: var(--ok);
+    color: var(--ok);
+  }
+  .opt-btn.wrong {
+    background: var(--warn-soft);
+    border-color: var(--warn);
+    color: var(--warn);
+  }
+  .quiz-feedback {
+    min-height: 44px;
+    margin-top: 14px;
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .quiz-result {
+    padding: 18px 8px;
+  }
+  .score-big {
+    font-family: Jua, sans-serif;
+    font-size: 46px;
+    color: var(--accent);
+    margin: 6px 0;
+  }
+
+  /* Info / Stickers */
+  .info-card {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius);
+    padding: 16px;
+    margin-bottom: 14px;
+    box-shadow: var(--shadow);
+  }
+  .info-card h2 {
+    font-family: Jua, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    margin: 0 0 10px;
+  }
+  .dday-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 10px;
+    margin-bottom: 12px;
+  }
+  .dday-box {
+    background: var(--surface-soft);
+    border-radius: 16px;
+    padding: 12px;
+    text-align: center;
+  }
+  .dday-box .label { font-size: 13px; color: var(--ink-muted); font-weight: 600; }
+  .dday-box .val { font-family: Jua, sans-serif; font-size: 26px; color: var(--accent); margin: 4px 0 2px; }
+  .dday-box .date { font-size: 12px; color: var(--ink-muted); }
+
+  table.sched {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 13px;
+  }
+  table.sched th, table.sched td {
+    padding: 9px 6px;
+    border-bottom: 1px solid var(--line);
+    text-align: center;
+  }
+  table.sched th {
+    color: var(--ink-muted);
+    font-weight: 700;
+  }
+  table.sched tr:last-child td { border-bottom: none; }
+
+  .sticker-board {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 8px;
+    margin-top: 8px;
+  }
+  .sticker-slot {
+    aspect-ratio: 1;
+    border-radius: 14px;
+    border: 1.5px dashed var(--line);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    background: var(--bg);
+  }
+  .sticker-slot.filled {
+    border-style: solid;
+    border-color: var(--gold);
+    background: var(--gold-soft);
+  }
+
+  .notice {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    line-height: 1.5;
+    margin-top: 8px;
+  }
+  .notice a {
+    color: var(--accent);
+    text-decoration: none;
+    font-weight: 700;
+  }
+
+  /* Mock Exam (기출형) */
+  .exam-banner {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: var(--radius);
+    padding: 14px 16px;
+    margin-bottom: 12px;
+    box-shadow: var(--shadow);
+  }
+  .exam-banner .row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    flex-wrap: wrap;
+  }
+  .exam-best {
+    font-family: Jua, sans-serif;
+    font-size: 15px;
+    color: var(--ok);
+    background: var(--ok-soft);
+    padding: 5px 12px;
+    border-radius: 999px;
+  }
+  .exam-q {
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 18px;
+    padding: 14px 14px 12px;
+    margin-bottom: 10px;
+    box-shadow: 0 3px 12px rgba(60, 40, 15, 0.05);
+  }
+  .exam-q.is-ok { border-color: var(--ok); background: var(--ok-soft); }
+  .exam-q.is-no { border-color: var(--warn); background: var(--warn-soft); }
+  .exam-q-head {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 6px;
+  }
+  .exam-type {
+    font-size: 11.5px;
+    font-weight: 700;
+    padding: 3px 8px;
+    border-radius: 999px;
+    background: var(--surface-soft);
+    color: var(--navy);
+  }
+  .exam-num {
+    font-family: Jua, sans-serif;
+    font-size: 15px;
+    color: var(--ink-muted);
+  }
+  .exam-prompt {
+    font-size: 15px;
+    font-weight: 600;
+    color: var(--ink);
+    margin-bottom: 8px;
+    line-height: 1.45;
+  }
+  .exam-prompt .hj {
+    font-family: Hahmlet, "Noto Serif CJK KR", serif;
+    font-size: 28px;
+    font-weight: 700;
+    display: inline-block;
+    margin: 4px 6px 0 0;
+    vertical-align: middle;
+  }
+  .exam-opts {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 7px;
+  }
+  .exam-opt {
+    min-height: 44px;
+    border-radius: 12px;
+    border: 1.5px solid var(--line);
+    background: var(--bg);
+    color: var(--ink);
+    font-family: Pretendard, sans-serif;
+    font-size: 14.5px;
+    font-weight: 600;
+    padding: 6px 10px;
+    cursor: pointer;
+    text-align: center;
+  }
+  .exam-opt.picked {
+    border-color: var(--accent);
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+  }
+  @media (prefers-color-scheme: dark) {
+    .exam-opt.picked { color: var(--ink); }
+  }
+  .exam-opt.ans-ok {
+    border-color: var(--ok);
+    background: var(--ok);
+    color: #fff;
+  }
+  .exam-opt.ans-wrong {
+    border-color: var(--warn);
+    background: var(--warn);
+    color: #fff;
+  }
+  .exam-exp {
+    margin-top: 8px;
+    font-size: 13px;
+    color: var(--ink);
+    background: rgba(255,255,255,0.65);
+    padding: 7px 10px;
+    border-radius: 10px;
+    display: none;
+  }
+  @media (prefers-color-scheme: dark) {
+    .exam-exp { background: rgba(0,0,0,0.28); }
+  }
+  .exam-q.is-ok .exam-exp,
+  .exam-q.is-no .exam-exp { display: block; }
+  .exam-result-box {
+    background: var(--surface);
+    border: 2px solid var(--accent);
+    border-radius: 20px;
+    padding: 16px;
+    margin: 12px 0;
+    text-align: center;
+    box-shadow: var(--shadow);
+  }
+  .exam-result-box .big {
+    font-family: Jua, sans-serif;
+    font-size: 36px;
+    color: var(--accent);
+    margin: 4px 0;
+  }
+</style>
+</head>
+<body>
+<div class="app">
+  <header class="top-header">
+    <div class="brand">
+      <h1>신우 & 엄마 한자 7급</h1>
+      <div class="sub">한국어문회 기준 150자 · 같이 외우고 도장 쾅!</div>
+    </div>
+    <div class="star-pill" id="starPill">별 0개</div>
+  </header>
+
+  <div class="who-row" id="whoRow">
+    <button class="who-btn active" data-who="shinwoo">신우 도전</button>
+    <button class="who-btn" data-who="mom">엄마 도전</button>
+  </div>
+
+  <section class="progress-card">
+    <div class="progress-row">
+      <span id="progLabel">신우 · 7급 신출 50자 도장</span>
+      <span class="num" id="progText">0 / 50</span>
+    </div>
+    <div class="bar-track"><div class="bar-fill" id="progBar"></div></div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab-btn active" data-tab="study">카드</button>
+    <button class="tab-btn" data-tab="quiz">퀴즈</button>
+    <button class="tab-btn" data-tab="exam">기출형</button>
+    <button class="tab-btn" data-tab="info">도장·일정</button>
+  </nav>
+
+  <!-- STUDY PANEL -->
+  <section class="panel active" id="panel-study">
+    <div class="chip-row" id="studyFilterRow">
+      <button class="chip active" data-level="7">7급 신출 (50)</button>
+      <button class="chip" data-level="7II">7급Ⅱ 복습 (50)</button>
+      <button class="chip" data-level="8">8급 복습 (50)</button>
+    </div>
+
+    <div class="flash-wrap">
+      <div class="flashcard" id="flashcard" role="button" tabindex="0">
+        <span class="card-badge" id="cardBadge">7급 · 1 / 50</span>
+        <span class="card-stamp">외웠어요!</span>
+        <div class="hanja-big" id="cardHanja">歌</div>
+        <div class="tap-hint front-hint">카드를 톡 누르면 뜻과 음이 나와요!</div>
+        <div class="back-info">
+          <div class="huneum" id="cardHuneum">노래 가</div>
+          <div class="meta" id="cardMeta">부수 欠 · 14획</div>
+          <div class="examples" id="cardExamples"></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="ctrl-row">
+      <button class="btn" id="prevBtn">이전</button>
+      <button class="btn btn-ok" id="learnBtn">외웠어요 도장</button>
+      <button class="btn btn-primary" id="nextBtn">다음</button>
+    </div>
+
+    <div class="section-title">
+      한눈에 보기
+      <span id="gridSummary">0자 완료</span>
+    </div>
+    <div class="hanja-grid" id="hanjaGrid"></div>
+  </section>
+
+  <!-- QUIZ PANEL -->
+  <section class="panel" id="panel-quiz">
+    <div class="chip-row" id="quizFilterRow">
+      <button class="chip active" data-scope="7">7급 신출</button>
+      <button class="chip" data-scope="7II">7급Ⅱ</button>
+      <button class="chip" data-scope="all">전체 150자</button>
+      <button class="chip" data-scope="wrong">틀린 글자</button>
+    </div>
+
+    <div class="quiz-card" id="quizCard">
+      <div id="quizPlay">
+        <div class="quiz-meta">
+          <span id="quizCount">문제 1 / 10</span>
+          <span id="quizScore">맞힌 개수 0</span>
+        </div>
+        <div class="quiz-hanja" id="quizHanja">歌</div>
+        <div class="quiz-q">이 한자의 뜻과 음은 무엇일까요?</div>
+        <div class="options" id="quizOptions"></div>
+        <div class="quiz-feedback" id="quizFeedback"></div>
+        <button class="btn btn-primary" id="quizNextBtn" style="width:100%; display:none; margin-top:8px;">다음 문제</button>
+      </div>
+      <div id="quizEnd" class="quiz-result" style="display:none;">
+        <div style="font-size:18px; font-weight:700;">퀴즈 끝! 정말 잘했어요!</div>
+        <div class="score-big" id="finalScore">8 / 10</div>
+        <div id="finalMsg" style="font-size:15px; color:var(--ink-muted); margin-bottom:16px;"></div>
+        <button class="btn btn-primary" id="quizRestartBtn" style="width:100%;">한 판 더 하기</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- EXAM PANEL (기출형 모의고사) -->
+  <section class="panel" id="panel-exam">
+    <div class="chip-row" id="examSetRow">
+      <button class="chip active" data-set="1">1회 (20문항)</button>
+      <button class="chip" data-set="2">2회 (20문항)</button>
+    </div>
+
+    <div class="exam-banner">
+      <div class="row">
+        <div>
+          <strong style="font-size:15px;" id="examTitle">7급 실전 기출형 · 1회</strong>
+          <div style="font-size:12.5px; color:var(--ink-muted); margin-top:2px;">한국어문회 출제 유형(독음·훈음·반의어·완성형·뜻풀이·획순) 반영 자체 문제</div>
+        </div>
+        <div class="exam-best" id="examBestBadge">최고 기록 없음</div>
+      </div>
+      <div class="notice" style="margin-top:8px;">
+        · 합격선: <strong>14 / 20 이상</strong> (실제 시험 70문항 · 49문항 이상과 같은 70%)<br>
+        · 공식 기출문제 원본은 <a href="https://www.hanja.re.kr">한국어문회 홈페이지</a> 기출문제 메뉴에서 내려받을 수 있어요.
+      </div>
+    </div>
+
+    <div id="examResultTop"></div>
+    <div id="examList"></div>
+
+    <div style="display:grid; grid-template-columns:1fr 1.6fr; gap:10px; margin-top:14px;">
+      <button class="btn" id="examResetBtn">다시 풀기</button>
+      <button class="btn btn-primary" id="examGradeBtn">채점하기</button>
+    </div>
+  </section>
+
+  <!-- INFO & STICKERS PANEL -->
+  <section class="panel" id="panel-info">
+    <div class="info-card">
+      <h2>신우 한자 기록 · 주관사 확인</h2>
+      <div class="dday-grid" style="margin-bottom:8px;">
+        <div class="dday-box">
+          <div class="label">8급 응시일</div>
+          <div class="val" style="font-size:21px; color:var(--ok);">2026.12.21</div>
+          <div class="date">합격 예상 (결과 대기)</div>
+        </div>
+        <div class="dday-box">
+          <div class="label">현재 적용 주관사</div>
+          <div class="val" style="font-size:20px; color:var(--navy);">한국어문회</div>
+          <div class="date">유치원 확인 전 임시 기준</div>
+        </div>
+      </div>
+      <div class="notice" style="margin-top:4px;">
+        · <strong>다우림명문유치원</strong>(서울 은평구 진관4로 31)의 한자급수시험 주관사는 공개 자료에 따로 적혀 있지 않아요.<br>
+        · 가장 많이 보는 <strong>한국어문회</strong> 기준으로 일정과 7급 150자를 먼저 담아 뒀어요. (대한검정회·한국한자실력평가원 등 다른 기관이면 배정 한자 수가 달라요!)<br>
+        · 합격증·수험표 또는 유치원(<a href="tel:02-389-6596">02-389-6596</a>)에서 주관사 확인 후 알려주시면 바로 맞춰 바꿀게요.
+      </div>
+    </div>
+
+    <div class="info-card">
+      <h2>신우의 반짝 스티커판</h2>
+      <div style="font-size:13px; color:var(--ink-muted); margin-bottom:6px;">
+        퀴즈에서 1문제 맞힐 때마다 별이 쌓이고, 5개마다 스티커가 채워져요! (현재 <strong id="stickerCountText">0</strong>개)
+      </div>
+      <div class="sticker-board" id="stickerBoard"></div>
+    </div>
+
+    <div class="info-card">
+      <h2>다음 시험 D-Day (한국어문회 제116회)</h2>
+      <div class="dday-grid">
+        <div class="dday-box">
+          <div class="label">원서 접수 시작</div>
+          <div class="val" id="ddayApply">D-26</div>
+          <div class="date">2027.01.25(월)</div>
+        </div>
+        <div class="dday-box">
+          <div class="label">제116회 시험일</div>
+          <div class="val" id="ddayExam">D-59</div>
+          <div class="date">2027.02.27(토)</div>
+        </div>
+      </div>
+
+      <table class="sched">
+        <thead>
+          <tr><th>회차</th><th>접수 기간</th><th>시험일</th><th>발표일</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>제116회</td><td>1.25~1.29</td><td>2.27(토)</td><td>3.26</td></tr>
+          <tr><td>제117회</td><td>4.26~4.30</td><td>5.29(토)</td><td>6.25</td></tr>
+          <tr><td>제118회</td><td>7.20~7.23</td><td>8.21(토)</td><td>9.24</td></tr>
+          <tr><td>제119회</td><td>10.18~10.22</td><td>11.13(토)</td><td>12.10</td></tr>
+        </tbody>
+      </table>
+      <div class="notice">
+        · 7급 시험: <strong>70문항 · 50분 · 49문항 이상 합격</strong> (한자 쓰기 문제 없음)<br>
+        · 2026년 기준 4~8급은 오전 11:00 시작(2027년 시각은 수험표 확인 필요)<br>
+        · 공식 접수: <a href="https://www.hanja.re.kr">한국어문회 홈페이지</a>
+      </div>
+    </div>
+  </section>
+</div>
+
+<script>
+// 7급 신출 50자 (한국어문회)
+const HANJA_7 = [
+  ["歌","노래 가","欠",14,"校歌 교가","歌手 가수"],
+  ["口","입 구","口",3,"人口 인구","入口 입구"],
+  ["旗","기 기","方",14,"國旗 국기","白旗 백기"],
+  ["同","한가지 동","口",6,"同時 동시","同生 동생"],
+  ["洞","골 동","水",9,"洞口 동구","洞長 동장"],
+  ["冬","겨울 동","冫",5,"冬至 동지","立冬 입동"],
+  ["登","오를 등","癶",12,"登山 등산","登校 등교"],
+  ["來","올 래","人",8,"來日 내일","來年 내년"],
+  ["老","늙을 로","老",6,"老人 노인","老母 노모"],
+  ["里","마을 리","里",7,"里長 이장","千里 천리"],
+  ["林","수풀 림","木",8,"山林 산림","林業 임업"],
+  ["面","낯 면","面",9,"面前 면전","場面 장면"],
+  ["命","목숨 명","口",8,"生命 생명","命名 명명"],
+  ["文","글월 문","文",4,"文字 문자","文學 문학"],
+  ["問","물을 문","口",11,"問答 문답","學問 학문"],
+  ["百","일백 백","白",6,"百姓 백성","百年 백년"],
+  ["夫","지아비 부","大",4,"農夫 농부","夫人 부인"],
+  ["算","셈 산","竹",14,"計算 계산","算數 산수"],
+  ["色","빛 색","色",6,"白色 백색","色紙 색지"],
+  ["夕","저녁 석","夕",3,"秋夕 추석","夕食 석식"],
+  ["少","적을 소","小",4,"少年 소년","少女 소녀"],
+  ["所","바 소","戶",8,"住所 주소","場所 장소"],
+  ["數","셈 수","攴",15,"數學 수학","算數 산수"],
+  ["植","심을 식","木",12,"植物 식물","植木日 식목일"],
+  ["心","마음 심","心",4,"安心 안심","中心 중심"],
+  ["語","말씀 어","言",14,"國語 국어","語學 어학"],
+  ["然","그럴 연","火",12,"自然 자연","天然 천연"],
+  ["有","있을 유","月",6,"有名 유명","有色 유색"],
+  ["育","기를 육","肉",8,"敎育 교육","體育 체육"],
+  ["邑","고을 읍","邑",7,"邑內 읍내","邑長 읍장"],
+  ["入","들 입","入",2,"入口 입구","入學 입학"],
+  ["字","글자 자","子",6,"漢字 한자","文字 문자"],
+  ["祖","할아비 조","示",10,"祖父 조부","祖國 조국"],
+  ["住","살 주","人",7,"住所 주소","住民 주민"],
+  ["主","임금·주인 주","丶",5,"主人 주인","主食 주식"],
+  ["重","무거울 중","里",9,"重大 중대","重力 중력"],
+  ["紙","종이 지","糸",10,"色紙 색지","答紙 답지"],
+  ["地","땅 지","土",6,"土地 토지","地下 지하"],
+  ["千","일천 천","十",3,"千年 천년","千里 천리"],
+  ["天","하늘 천","大",4,"天地 천지","天然 천연"],
+  ["川","내 천","巛",3,"山川 산천","川邊 천변"],
+  ["草","풀 초","艸",10,"草木 초목","花草 화초"],
+  ["村","마을 촌","木",7,"農村 농촌","江村 강촌"],
+  ["秋","가을 추","禾",9,"秋夕 추석","春秋 춘추"],
+  ["春","봄 춘","日",9,"春秋 춘추","立春 입춘"],
+  ["出","날 출","凵",5,"出口 출구","出入 출입"],
+  ["便","편할 편","人",9,"便安 편안","便紙 편지"],
+  ["夏","여름 하","夊",10,"夏至 하지","立夏 입하"],
+  ["花","꽃 화","艸",8,"花草 화초","生花 생화"],
+  ["休","쉴 휴","人",6,"休日 휴일","休校 휴교"]
+];
+
+// 7급Ⅱ 50자
+const HANJA_7II = [
+  ["家","집 가"],["間","사이 간"],["江","강 강"],["車","수레 차"],["工","장인 공"],
+  ["空","빌 공"],["氣","기운 기"],["記","기록할 기"],["男","사내 남"],["內","안 내"],
+  ["農","농사 농"],["答","대답 답"],["道","길 도"],["動","움직일 동"],["力","힘 력"],
+  ["立","설 립"],["每","매양 매"],["名","이름 명"],["物","물건 물"],["方","모 방"],
+  ["不","아닐 불"],["事","일 사"],["上","윗 상"],["姓","성 성"],["世","인간 세"],
+  ["手","손 수"],["時","때 시"],["市","저자 시"],["食","밥 식"],["安","편안 안"],
+  ["午","낮 오"],["右","오른 우"],["子","아들 자"],["自","스스로 자"],["場","마당 장"],
+  ["電","번개 전"],["前","앞 전"],["全","온전 전"],["正","바를 정"],["足","발 족"],
+  ["左","왼 좌"],["直","곧을 직"],["平","평평할 평"],["下","아래 하"],["漢","한나라 한"],
+  ["海","바다 해"],["話","말씀 화"],["活","살 활"],["孝","효도 효"],["後","뒤 후"]
+];
+
+// 8급 50자
+const HANJA_8 = [
+  ["校","학교 교"],["敎","가르칠 교"],["九","아홉 구"],["國","나라 국"],["軍","군사 군"],
+  ["金","쇠 금"],["南","남녘 남"],["女","계집 녀"],["年","해 년"],["大","큰 대"],
+  ["東","동녘 동"],["六","여섯 륙"],["萬","일만 만"],["母","어미 모"],["木","나무 목"],
+  ["門","문 문"],["民","백성 민"],["白","흰 백"],["父","아비 부"],["北","북녘 북"],
+  ["四","넉 사"],["山","메 산"],["三","석 삼"],["生","날 생"],["西","서녘 서"],
+  ["先","먼저 선"],["小","작을 소"],["水","물 수"],["室","집 실"],["十","열 십"],
+  ["五","다섯 오"],["王","임금 왕"],["外","바깥 외"],["月","달 월"],["二","두 이"],
+  ["人","사람 인"],["一","한 일"],["日","날 일"],["長","긴 장"],["弟","아우 제"],
+  ["中","가운데 중"],["靑","푸를 청"],["寸","마디 촌"],["七","일곱 칠"],["土","흙 토"],
+  ["八","여덟 팔"],["學","배울 학"],["韓","한국 한"],["兄","형 형"],["火","불 화"]
+];
+
+const POOLS = { "7": HANJA_7, "7II": HANJA_7II, "8": HANJA_8 };
+const ALL_HANJA = [...HANJA_7, ...HANJA_7II, ...HANJA_8];
+
+let currentWho = "shinwoo";
+let currentLevel = "7";
+let currentIdx = 0;
+
+function whoLabel() { return currentWho === "shinwoo" ? "신우" : "엄마"; }
+
+// Helpers for per-person, per-item localStorage
+function keyPrefix() { return currentWho === "shinwoo" ? "" : "mom_"; }
+function isLearned(ch) { return localStorage.getItem(keyPrefix() + "learned_" + ch) === "1"; }
+function setLearned(ch, val) {
+  const k = keyPrefix() + "learned_" + ch;
+  if (val) localStorage.setItem(k, "1");
+  else localStorage.removeItem(k);
+}
+function isWrong(ch) { return localStorage.getItem(keyPrefix() + "wrong_" + ch) === "1"; }
+function setWrong(ch, val) {
+  const k = keyPrefix() + "wrong_" + ch;
+  if (val) localStorage.setItem(k, "1");
+  else localStorage.removeItem(k);
+}
+function getStars() { return parseInt(localStorage.getItem(keyPrefix() + "stars_count") || "0", 10); }
+function addStar(n = 1) {
+  localStorage.setItem(keyPrefix() + "stars_count", String(getStars() + n));
+  updateGlobalUI();
+}
+
+document.querySelectorAll("#whoRow .who-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll("#whoRow .who-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentWho = btn.dataset.who;
+    updateGlobalUI();
+    renderStudyCard(false);
+    renderGrid();
+    if (document.getElementById("panel-quiz").classList.contains("active")) startQuiz();
+    renderExam();
+  });
+});
+
+function updateGlobalUI() {
+  const stars = getStars();
+  document.getElementById("starPill").textContent = `${whoLabel()} 별 ${stars}개`;
+  document.getElementById("progLabel").textContent = `${whoLabel()} · 7급 신출 50자 도장`;
+
+  const learned7 = HANJA_7.filter(item => isLearned(item[0])).length;
+  document.getElementById("progText").textContent = `${learned7} / 50`;
+  document.getElementById("progBar").style.width = `${(learned7 / 50) * 100}%`;
+
+  const stickers = Math.floor(stars / 5);
+  document.getElementById("stickerCountText").textContent = String(stickers);
+  const board = document.getElementById("stickerBoard");
+  board.innerHTML = "";
+  const icons = ["⭐","🌟","🏅","🎉","🏆","🦊","🐯","🐼","🚀","🎈","🍀","👑","🌈","💎","🦋","🍓","🦖","🎁"];
+  for (let i = 0; i < 18; i++) {
+    const slot = document.createElement("div");
+    slot.className = "sticker-slot" + (i < stickers ? " filled" : "");
+    slot.textContent = i < stickers ? icons[i % icons.length] : "";
+    board.appendChild(slot);
+  }
+}
+
+// Tabs
+document.querySelectorAll(".tab-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    document.querySelectorAll(".tab-btn").forEach(b => b.classList.remove("active"));
+    document.querySelectorAll(".panel").forEach(p => p.classList.remove("active"));
+    btn.classList.add("active");
+    document.getElementById("panel-" + btn.dataset.tab).classList.add("active");
+    if (btn.dataset.tab === "quiz" && !quizStarted) startQuiz();
+  });
+});
+
+// Study filters
+document.querySelectorAll("#studyFilterRow .chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    document.querySelectorAll("#studyFilterRow .chip").forEach(c => c.classList.remove("active"));
+    chip.classList.add("active");
+    currentLevel = chip.dataset.level;
+    currentIdx = 0;
+    renderStudyCard(false);
+    renderGrid();
+  });
+});
+
+function renderStudyCard(keepFlip) {
+  const list = POOLS[currentLevel];
+  const item = list[currentIdx];
+  const fc = document.getElementById("flashcard");
+  if (!keepFlip) fc.classList.remove("flipped");
+  fc.classList.toggle("learned", isLearned(item[0]));
+
+  const label = currentLevel === "7" ? "7급" : (currentLevel === "7II" ? "7급Ⅱ" : "8급");
+  document.getElementById("cardBadge").textContent = `${label} · ${currentIdx + 1} / ${list.length}`;
+  document.getElementById("cardHanja").textContent = item[0];
+  document.getElementById("cardHuneum").textContent = item[1];
+
+  const metaEl = document.getElementById("cardMeta");
+  const exEl = document.getElementById("cardExamples");
+  if (item.length >= 6) {
+    metaEl.textContent = `부수 ${item[2]} · ${item[3]}획`;
+    exEl.innerHTML = `<div class="ex-pill">${item[4].split(" ")[0]}<span>${item[4].split(" ")[1]}</span></div>` +
+                     `<div class="ex-pill">${item[5].split(" ")[0]}<span>${item[5].split(" ")[1]}</span></div>`;
+  } else {
+    metaEl.textContent = `${label} 복습 한자`;
+    exEl.innerHTML = "";
+  }
+
+  const learnBtn = document.getElementById("learnBtn");
+  learnBtn.textContent = isLearned(item[0]) ? "도장 취소" : "외웠어요 도장";
+  learnBtn.className = isLearned(item[0]) ? "btn" : "btn btn-ok";
+}
+
+function renderGrid() {
+  const list = POOLS[currentLevel];
+  const grid = document.getElementById("hanjaGrid");
+  grid.innerHTML = "";
+  let doneCount = 0;
+  list.forEach((item, idx) => {
+    const learned = isLearned(item[0]);
+    if (learned) doneCount++;
+    const tile = document.createElement("button");
+    tile.className = "mini-tile" + (learned ? " learned" : "") + (idx === currentIdx ? " current" : "") + (isWrong(item[0]) ? " wrong" : "");
+    tile.innerHTML = `<div class="ch">${item[0]}</div><div class="hm">${item[1].split(" ").slice(-1)[0]}</div>`;
+    tile.addEventListener("click", () => {
+      currentIdx = idx;
+      renderStudyCard(false);
+      renderGrid();
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+    grid.appendChild(tile);
+  });
+  document.getElementById("gridSummary").textContent = `${doneCount} / ${list.length} 완료`;
+}
+
+document.getElementById("flashcard").addEventListener("click", () => {
+  document.getElementById("flashcard").classList.toggle("flipped");
+});
+
+document.getElementById("prevBtn").addEventListener("click", () => {
+  const list = POOLS[currentLevel];
+  currentIdx = (currentIdx - 1 + list.length) % list.length;
+  renderStudyCard(false);
+  renderGrid();
+});
+
+document.getElementById("nextBtn").addEventListener("click", () => {
+  const list = POOLS[currentLevel];
+  currentIdx = (currentIdx + 1) % list.length;
+  renderStudyCard(false);
+  renderGrid();
+});
+
+document.getElementById("learnBtn").addEventListener("click", () => {
+  const list = POOLS[currentLevel];
+  const ch = list[currentIdx][0];
+  const nextVal = !isLearned(ch);
+  setLearned(ch, nextVal);
+  if (nextVal) addStar(1);
+  renderStudyCard(true);
+  renderGrid();
+  updateGlobalUI();
+});
+
+// Quiz
+let quizScope = "7";
+let quizQuestions = [];
+let quizPos = 0;
+let quizCorrect = 0;
+let quizAnswered = false;
+let quizStarted = false;
+
+document.querySelectorAll("#quizFilterRow .chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    document.querySelectorAll("#quizFilterRow .chip").forEach(c => c.classList.remove("active"));
+    chip.classList.add("active");
+    quizScope = chip.dataset.scope;
+    startQuiz();
+  });
+});
+
+function shuffle(arr) {
+  const a = arr.slice();
+  for (let i = a.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+function getQuizPool() {
+  if (quizScope === "7") return HANJA_7;
+  if (quizScope === "7II") return HANJA_7II;
+  if (quizScope === "wrong") {
+    const w = ALL_HANJA.filter(it => isWrong(it[0]));
+    return w.length >= 4 ? w : HANJA_7;
+  }
+  return ALL_HANJA;
+}
+
+function startQuiz() {
+  quizStarted = true;
+  const pool = getQuizPool();
+  quizQuestions = shuffle(pool).slice(0, Math.min(10, pool.length));
+  quizPos = 0;
+  quizCorrect = 0;
+  document.getElementById("quizPlay").style.display = "block";
+  document.getElementById("quizEnd").style.display = "none";
+  renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+  quizAnswered = false;
+  const item = quizQuestions[quizPos];
+  document.getElementById("quizCount").textContent = `문제 ${quizPos + 1} / ${quizQuestions.length}`;
+  document.getElementById("quizScore").textContent = `맞힌 개수 ${quizCorrect}`;
+  document.getElementById("quizHanja").textContent = item[0];
+  document.getElementById("quizFeedback").textContent = "";
+  document.getElementById("quizNextBtn").style.display = "none";
+
+  const distractors = shuffle(ALL_HANJA.filter(x => x[0] !== item[0] && x[1] !== item[1])).slice(0, 3);
+  const choices = shuffle([item, ...distractors]);
+  const optsEl = document.getElementById("quizOptions");
+  optsEl.innerHTML = "";
+  choices.forEach(c => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    btn.textContent = c[1];
+    btn.addEventListener("click", () => handleQuizAnswer(btn, c, item));
+    optsEl.appendChild(btn);
+  });
+}
+
+function handleQuizAnswer(btn, chosen, answer) {
+  if (quizAnswered) return;
+  quizAnswered = true;
+  const buttons = document.querySelectorAll("#quizOptions .opt-btn");
+  buttons.forEach(b => {
+    if (b.textContent === answer[1]) b.classList.add("correct");
+  });
+  const fb = document.getElementById("quizFeedback");
+  if (chosen[0] === answer[0]) {
+    quizCorrect++;
+    setWrong(answer[0], false);
+    addStar(1);
+    fb.style.color = "var(--ok)";
+    fb.textContent = `정답! ${answer[0]} = ${answer[1]} (+별 1개!)`;
+  } else {
+    btn.classList.add("wrong");
+    setWrong(answer[0], true);
+    fb.style.color = "var(--warn)";
+    fb.textContent = `아쉬워요! 정답은 '${answer[1]}'이에요.`;
+  }
+  document.getElementById("quizScore").textContent = `맞힌 개수 ${quizCorrect}`;
+  document.getElementById("quizNextBtn").style.display = "block";
+  renderGrid();
+}
+
+document.getElementById("quizNextBtn").addEventListener("click", () => {
+  quizPos++;
+  if (quizPos < quizQuestions.length) {
+    renderQuizQuestion();
+  } else {
+    document.getElementById("quizPlay").style.display = "none";
+    document.getElementById("quizEnd").style.display = "block";
+    document.getElementById("finalScore").textContent = `${quizCorrect} / ${quizQuestions.length}`;
+    const msg = quizCorrect === quizQuestions.length
+      ? "만점!! 신우 한자 박사님이에요!"
+      : quizCorrect >= 7
+        ? "합격선 돌파! 진짜 멋져요!"
+        : "한 번 더 풀면 금방 다 맞힐 수 있어요!";
+    document.getElementById("finalMsg").textContent = msg;
+  }
+});
+
+document.getElementById("quizRestartBtn").addEventListener("click", startQuiz);
+
+// D-Day calculator
+function calcDDay(dateStr) {
+  const now = new Date();
+  const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const parts = dateStr.split("-").map(Number);
+  const target = new Date(parts[0], parts[1] - 1, parts[2]);
+  const diff = Math.round((target - today) / 86400000);
+  if (diff > 0) return `D-${diff}`;
+  if (diff === 0) return "D-Day";
+  return `D+${Math.abs(diff)}`;
+}
+document.getElementById("ddayApply").textContent = calcDDay("2027-01-25");
+document.getElementById("ddayExam").textContent = calcDDay("2027-02-27");
+
+// Real-style mock exam sets (한국어문회 7급 6개 유형 반영)
+const EXAM_SETS = {
+  "1": [
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"歌", o:["노래 가","집 가","거리 가","길 가"], a:0, e:"歌(노래 가) — 校歌(교가), 歌手(가수)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"登", o:["길 등","등불 등","오를 등","등 등"], a:2, e:"登(오를 등) — 登山(등산), 登校(등교)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"問", o:["문 문","글월 문","들을 문","물을 문"], a:3, e:"問(물을 문) — 門(문 문) 안에 口(입 구)가 있어 물어보는 뜻이에요."},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"然", o:["해 연","그럴 연","연기 연","인연 연"], a:1, e:"然(그럴 연) — 自然(자연), 天然(천연)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"林", o:["나무 목","수풀 림","숲 삼","마을 촌"], a:1, e:"林(수풀 림) — 木(나무 목)이 두 개 모인 글자예요."},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"算", o:["셈 산","산 산","낳을 산","흩을 산"], a:0, e:"算(셈 산) — 計算(계산), 算數(산수)"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"秋夕", o:["춘석","추석","추식","춘식"], a:1, e:"秋(가을 추) + 夕(저녁 석) = 추석"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"便安", o:["편안","변안","편안전","연안"], a:0, e:"便(편할 편) + 安(편안 안) = 편안"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"國旗", o:["국기","국지","국기일","문기"], a:0, e:"國(나라 국) + 旗(기 기) = 국기"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"植木日", o:["색목일","식목일","직목일","심목일"], a:1, e:"植(심을 식) + 木(나무 목) + 日(날 일) = 식목일"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"住所", o:["주소","주장","주동","주산"], a:0, e:"住(살 주) + 所(바 소) = 주소"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"休日", o:["인일","휴일","목일","체일"], a:1, e:"休(쉴 휴) + 日(날 일) = 휴일"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"數學", o:["수학교","산학","수학","식학"], a:2, e:"數(셈 수) + 學(배울 학) = 수학"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"天地", o:["천지","대지","천토","전지"], a:0, e:"天(하늘 천) + 地(땅 지) = 천지"},
+    {t:"반의어", q:"入(들 입)과 반대 뜻의 한자는?", h:"入 ↔ □", o:["口","出","山","上"], a:1, e:"入(들 입: 들어가다) ↔ 出(날 출: 나가다)"},
+    {t:"반의어", q:"冬(겨울 동)과 반대 계절의 한자는?", h:"冬 ↔ □", o:["秋","春","夏","夕"], a:2, e:"冬(겨울 동) ↔ 夏(여름 하)"},
+    {t:"완성형", q:"'자연'을 한자로 쓸 때 빈 칸에 알맞은 글자는?", h:"自 □", o:["然","火","心","然"], a:0, e:"自然(자연): 스스로 자 + 그럴 연"},
+    {t:"완성형", q:"'입구'를 한자로 쓸 때 빈 칸에 알맞은 글자는?", h:"□ 口", o:["出","人","入","大"], a:2, e:"入口(입구): 들 입 + 입 구"},
+    {t:"뜻풀이", q:"'땅에 뿌리를 내리고 사는 생물(植物)'에서 앞 글자 植의 뜻과 음은?", h:"植", o:["밥 식","심을 식","색 색","나무 목"], a:1, e:"植(심을 식) + 物(물건 물) = 식물"},
+    {t:"획순·획수", q:"口(입 구)는 모두 몇 획일까요?", h:"口", o:["2획","3획","4획","5획"], a:1, e:"口는 왼쪽 세로(1) → 위·오른쪽 꺾기(2) → 아래 가로(3), 총 3획이에요."}
+  ],
+  "2": [
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"紙", o:["땅 지","알 지","종이 지","가지 지"], a:2, e:"紙(종이 지) — 色紙(색지), 便紙(편지)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"心", o:["마음 심","깊을 심","실을 심","찾을 심"], a:0, e:"心(마음 심) — 安心(안심), 中心(중심)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"語", o:["물고기 어","말씀 어","어조사 어","나 어"], a:1, e:"語(말씀 어) — 國語(국어), 語學(어학)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"育", o:["고기 육","여섯 륙","기를 육","오를 육"], a:2, e:"育(기를 육) — 敎育(교육), 體育(체육)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"重", o:["가운데 중","무거울 중","무리 중","마을 리"], a:1, e:"重(무거울 중) — 重大(중대), 重力(중력)"},
+    {t:"훈음", q:"다음 한자의 뜻과 음은?", h:"花", o:["불 화","말씀 화","꽃 화","풀 초"], a:2, e:"花(꽃 화) — 花草(화초), 生花(생화)"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"來日", o:["내일","래일","오늘","날일"], a:0, e:"來(올 래) + 日(날 일) = 내일(두음법칙으로 '내일')"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"老人", o:["로인","노인","부인","선인"], a:1, e:"老(늙을 로) + 人(사람 인) = 노인(두음법칙)"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"山川", o:["산천","산수","천산","산림"], a:0, e:"山(메 산) + 川(내 천) = 산천"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"文字", o:["문자","문장","학자","글자"], a:0, e:"文(글월 문) + 字(글자 자) = 문자"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"草木", o:["화목","초목","임목","식목"], a:1, e:"草(풀 초) + 木(나무 목) = 초목"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"有名", o:["무명","유명","유색","유인"], a:1, e:"有(있을 유) + 名(이름 명) = 유명"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"祖國", o:["조부","조국","한국","본국"], a:1, e:"祖(할아비 조) + 國(나라 국) = 조국"},
+    {t:"독음", q:"다음 낱말을 바르게 읽은 것은?", h:"少數", o:["소수","소년","소녀","다수"], a:0, e:"少(적을 소) + 數(셈 수) = 소수"},
+    {t:"반의어", q:"春(봄 춘)과 짝을 이루는 계절 한자 '가을'은?", h:"春秋", o:["夏","秋","冬","夕"], a:1, e:"春(봄 춘) + 秋(가을 추) = 춘추"},
+    {t:"반의어", q:"千(일천 천)보다 10배 작은 숫자의 한자는?", h:"百 · 千", o:["十","百","萬","五"], a:1, e:"百(일백 백) × 10 = 千(일천 천)"},
+    {t:"완성형", q:"'편지'를 한자로 쓸 때 빈 칸에 알맞은 글자는?", h:"便 □", o:["地","紙","色","文"], a:1, e:"便紙(편지): 편할 편 + 종이 지"},
+    {t:"완성형", q:"'농촌'을 한자로 쓸 때 빈 칸에 알맞은 글자는?", h:"農 □", o:["邑","里","村","林"], a:2, e:"農村(농촌): 농사 농 + 마을 촌"},
+    {t:"뜻풀이", q:"'물건을 가진 사람' 또는 '손님의 반대말'인 낱말(主人)의 主 뜻은?", h:"主", o:["살 주","주인 주","마을 촌","길 도"], a:1, e:"主(주인 주) + 人(사람 인) = 주인"},
+    {t:"획순·획수", q:"入(들 입)은 모두 몇 획일까요?", h:"入", o:["1획","2획","3획","4획"], a:1, e:"入은 짧은 왼쪽 삐침(1) → 긴 오른쪽 파임(2), 총 2획이에요."}
+  ]
+};
+// fix duplicate option in set1 q17 ("然" appeared twice)
+EXAM_SETS["1"][16].o = ["然","火","心","天"];
+
+let currentExamSet = "1";
+let examPicks = {};
+let examGraded = false;
+
+function examBestKey(setId) {
+  return keyPrefix() + "exam_best_" + setId;
+}
+
+document.querySelectorAll("#examSetRow .chip").forEach(chip => {
+  chip.addEventListener("click", () => {
+    document.querySelectorAll("#examSetRow .chip").forEach(c => c.classList.remove("active"));
+    chip.classList.add("active");
+    currentExamSet = chip.dataset.set;
+    examPicks = {};
+    examGraded = false;
+    renderExam();
+  });
+});
+
+function renderExam() {
+  const qs = EXAM_SETS[currentExamSet];
+  document.getElementById("examTitle").textContent = `${whoLabel()} · 7급 실전 기출형 ${currentExamSet}회`;
+  const best = localStorage.getItem(examBestKey(currentExamSet));
+  document.getElementById("examBestBadge").textContent = best !== null ? `최고 ${best} / 20` : "최고 기록 없음";
+
+  const topEl = document.getElementById("examResultTop");
+  if (examGraded) {
+    let ok = 0;
+    qs.forEach((q, idx) => { if (examPicks[idx] === q.a) ok++; });
+    const pass = ok >= 14;
+    topEl.innerHTML = `<div class="exam-result-box">
+      <div style="font-size:15px; font-weight:700; color:${pass ? 'var(--ok)' : 'var(--warn)'};">
+        ${pass ? '축하해요! 합격선 돌파!' : '아쉬워요! 틀린 해설 보고 다시 도전해요!'}
+      </div>
+      <div class="big">${ok} / 20</div>
+      <div style="font-size:13px; color:var(--ink-muted);">환산 점수 ${ok * 5}점 (70점 이상 합격)</div>
+    </div>`;
+  } else {
+    topEl.innerHTML = "";
+  }
+
+  const listEl = document.getElementById("examList");
+  listEl.innerHTML = "";
+  qs.forEach((q, idx) => {
+    const picked = examPicks[idx];
+    const div = document.createElement("div");
+    let cls = "exam-q";
+    if (examGraded) cls += picked === q.a ? " is-ok" : " is-no";
+    div.className = cls;
+
+    let optsHtml = "";
+    q.o.forEach((optText, oi) => {
+      let oc = "exam-opt";
+      if (!examGraded && picked === oi) oc += " picked";
+      if (examGraded) {
+        if (oi === q.a) oc += " ans-ok";
+        else if (picked === oi && oi !== q.a) oc += " ans-wrong";
+      }
+      optsHtml += `<button class="${oc}" data-qi="${idx}" data-oi="${oi}">${oi+1}. ${optText}</button>`;
+    });
+
+    div.innerHTML = `
+      <div class="exam-q-head">
+        <span class="exam-num">${idx+1}번</span>
+        <span class="exam-type">${q.t}</span>
+      </div>
+      <div class="exam-prompt">${q.q}<br><span class="hj">${q.h}</span></div>
+      <div class="exam-opts">${optsHtml}</div>
+      <div class="exam-exp">${examGraded ? (picked === q.a ? "정답! " : "정답은 " + (q.a+1) + "번. ") : ""}${q.e}</div>
+    `;
+    listEl.appendChild(div);
+  });
+
+  if (!examGraded) {
+    listEl.querySelectorAll(".exam-opt").forEach(btn => {
+      btn.addEventListener("click", () => {
+        const qi = Number(btn.dataset.qi);
+        const oi = Number(btn.dataset.oi);
+        examPicks[qi] = oi;
+        const parent = btn.closest(".exam-opts");
+        parent.querySelectorAll(".exam-opt").forEach(b => b.classList.remove("picked"));
+        btn.classList.add("picked");
+      });
+    });
+  }
+}
+
+document.getElementById("examGradeBtn").addEventListener("click", () => {
+  if (examGraded) return;
+  const qs = EXAM_SETS[currentExamSet];
+  let ok = 0;
+  qs.forEach((q, idx) => { if (examPicks[idx] === q.a) ok++; });
+  examGraded = true;
+  const bk = examBestKey(currentExamSet);
+  const prev = parseInt(localStorage.getItem(bk) || "-1", 10);
+  if (ok > prev) localStorage.setItem(bk, String(ok));
+  if (ok >= 14) addStar(3);
+  else if (ok >= 8) addStar(1);
+  renderExam();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+document.getElementById("examResetBtn").addEventListener("click", () => {
+  examPicks = {};
+  examGraded = false;
+  renderExam();
+  window.scrollTo({ top: 0, behavior: "smooth" });
+});
+
+// Initial render
+updateGlobalUI();
+renderStudyCard(false);
+renderGrid();
+renderExam();
+</script>
+</body>
+</html>
