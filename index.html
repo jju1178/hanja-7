@@ -3,12 +3,12 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<title>신우 한자 7급 쏙쏙</title>
+<title>한자 7급 쏙쏙</title>
 <meta name="description" content="한자 7급 배정한자 150자 학습 · 퀴즈 · 기출형 모의고사">
 <meta property="og:type" content="website">
-<meta property="og:site_name" content="신우 한자 7급 쏙쏙">
+<meta property="og:site_name" content="한자 7급 쏙쏙">
 <meta property="og:locale" content="ko_KR">
-<meta property="og:title" content="신우 한자 7급 쏙쏙">
+<meta property="og:title" content="한자 7급 쏙쏙">
 <meta property="og:description" content="한자 7급 배정한자 150자 학습 · 퀴즈 · 기출형 모의고사">
 <meta name="theme-color" content="#FFF9F0">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -92,11 +92,33 @@
     letter-spacing: -0.01em;
     color: var(--ink);
   }
+  .brand { min-width: 0; }
   .brand .sub {
     font-size: 13px;
     color: var(--ink-muted);
     margin-top: 2px;
   }
+  .header-side {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 6px;
+    flex-shrink: 0;
+  }
+  .name-edit-btn {
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink-muted);
+    border-radius: 999px;
+    padding: 5px 11px;
+    font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
+    font-size: 12.5px;
+    font-weight: 600;
+    line-height: 1.2;
+    cursor: pointer;
+    white-space: nowrap;
+  }
+  .name-edit-btn:active { transform: scale(0.97); }
   .star-pill {
     display: flex;
     align-items: center;
@@ -730,26 +752,140 @@
     color: var(--accent);
     margin: 4px 0;
   }
+
+  /* Name setup / edit modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 18px;
+    background: rgba(25, 18, 10, 0.48);
+    backdrop-filter: blur(2px);
+  }
+  .modal-backdrop[hidden],
+  .modal-btn[hidden] { display: none; }
+  .modal-sheet {
+    width: 100%;
+    max-width: 400px;
+    background: var(--surface);
+    border: 1.5px solid var(--line);
+    border-radius: 24px;
+    box-shadow: 0 18px 50px rgba(0, 0, 0, 0.28);
+    padding: 22px 20px 20px;
+  }
+  .modal-emoji {
+    width: 54px;
+    height: 54px;
+    margin: 0 auto 10px;
+    border-radius: 18px;
+    background: var(--accent-soft);
+    color: var(--accent-dark);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: Hahmlet, "Noto Serif CJK KR", serif;
+    font-size: 30px;
+    font-weight: 700;
+  }
+  .modal-sheet h2 {
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 23px;
+    font-weight: 400;
+    text-align: center;
+    margin: 0 0 6px;
+    color: var(--ink);
+  }
+  .modal-desc {
+    font-size: 13.5px;
+    line-height: 1.5;
+    color: var(--ink-muted);
+    text-align: center;
+    margin: 0 0 16px;
+  }
+  .field { display: block; margin-bottom: 12px; }
+  .field-label {
+    display: block;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--ink);
+    margin-bottom: 6px;
+  }
+  .field input {
+    width: 100%;
+    min-height: 48px;
+    border: 1.5px solid var(--line);
+    border-radius: 14px;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: inherit;
+    font-size: 16px;
+    padding: 0 14px;
+  }
+  .field input::placeholder { color: var(--ink-muted); opacity: 0.75; }
+  .field input:focus {
+    outline: none;
+    border-color: var(--accent);
+    box-shadow: 0 0 0 3px var(--accent-soft);
+  }
+  .modal-hint {
+    font-size: 12.5px;
+    color: var(--ink-muted);
+    margin: 2px 0 16px;
+    line-height: 1.45;
+  }
+  .modal-actions { display: flex; gap: 8px; }
+  .modal-btn {
+    flex: 1;
+    min-height: 50px;
+    border-radius: 16px;
+    border: 1.5px solid var(--line);
+    background: var(--surface);
+    color: var(--ink);
+    font-family: Jua, Pretendard, sans-serif;
+    font-size: 17px;
+    cursor: pointer;
+  }
+  .modal-btn:active { transform: scale(0.98); }
+  .modal-btn-primary {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+  }
+  @media (max-width: 480px) {
+    .modal-backdrop { align-items: flex-end; padding: 0; }
+    .modal-sheet {
+      max-width: none;
+      border-radius: 24px 24px 0 0;
+      border-bottom: none;
+      padding-bottom: calc(20px + env(safe-area-inset-bottom));
+    }
+  }
 </style>
 </head>
 <body>
 <div class="app">
   <header class="top-header">
     <div class="brand">
-      <h1>신우 & 엄마 한자 7급</h1>
+      <h1 id="appTitle">아이 &amp; 엄마 한자 7급</h1>
       <div class="sub">한국어문회 기준 150자 · 같이 외우고 도장 쾅!</div>
     </div>
-    <div class="star-pill" id="starPill">별 0개</div>
+    <div class="header-side">
+      <div class="star-pill" id="starPill">별 0개</div>
+      <button class="name-edit-btn" id="nameEditBtn" type="button">이름 변경</button>
+    </div>
   </header>
 
   <div class="who-row" id="whoRow">
-    <button class="who-btn active" data-who="shinwoo">신우 도전</button>
-    <button class="who-btn" data-who="mom">엄마 도전</button>
+    <button class="who-btn active" data-who="shinwoo" id="whoChildBtn">아이 도전</button>
+    <button class="who-btn" data-who="mom" id="whoParentBtn">엄마 도전</button>
   </div>
 
   <section class="progress-card">
     <div class="progress-row">
-      <span id="progLabel">신우 · 7급 신출 50자 도장</span>
+      <span id="progLabel">아이 · 7급 신출 50자 도장</span>
       <span class="num" id="progText">0 / 50</span>
     </div>
     <div class="bar-track"><div class="bar-fill" id="progBar"></div></div>
@@ -860,28 +996,28 @@
   <!-- INFO & STICKERS PANEL -->
   <section class="panel" id="panel-info">
     <div class="info-card">
-      <h2>신우 한자 기록 · 주관사 확인</h2>
+      <h2><span id="infoRecordTitle">아이</span> 학습 기록 · 주관사 확인</h2>
       <div class="dday-grid" style="margin-bottom:8px;">
-        <div class="dday-box">
-          <div class="label">8급 응시일</div>
-          <div class="val" style="font-size:21px; color:var(--ok);">2026.12.21</div>
-          <div class="date">합격 예상 (결과 대기)</div>
-        </div>
         <div class="dday-box">
           <div class="label">현재 적용 주관사</div>
           <div class="val" style="font-size:20px; color:var(--navy);">한국어문회</div>
-          <div class="date">유치원 확인 전 임시 기준</div>
+          <div class="date">7급 배정한자 150자 기준</div>
+        </div>
+        <div class="dday-box">
+          <div class="label">7급 시험</div>
+          <div class="val" style="font-size:20px; color:var(--ok);">70문항 · 50분</div>
+          <div class="date">49문항 이상 합격</div>
         </div>
       </div>
       <div class="notice" style="margin-top:4px;">
-        · <strong>다우림명문유치원</strong>(서울 은평구 진관4로 31)의 한자급수시험 주관사는 공개 자료에 따로 적혀 있지 않아요.<br>
-        · 가장 많이 보는 <strong>한국어문회</strong> 기준으로 일정과 7급 150자를 먼저 담아 뒀어요. (대한검정회·한국한자실력평가원 등 다른 기관이면 배정 한자 수가 달라요!)<br>
-        · 합격증·수험표 또는 유치원(<a href="tel:02-389-6596">02-389-6596</a>)에서 주관사 확인 후 알려주시면 바로 맞춰 바꿀게요.
+        · <strong>한국어문회 기준</strong> · 실제 응시 기관에서 주관사를 확인해 보세요.<br>
+        · 가장 많이 보는 <strong>한국어문회</strong> 기준으로 일정과 7급 150자를 담아 뒀어요. (대한검정회·한국한자실력평가원 등 다른 기관이면 배정 한자 수가 달라요!)<br>
+        · 실제 시험 일정과 접수는 <a href="https://www.hanja.re.kr">한국어문회 홈페이지</a>에서 확인하세요.
       </div>
     </div>
 
     <div class="info-card">
-      <h2>신우의 반짝 스티커판</h2>
+      <h2 id="stickerTitle">아이의 반짝 스티커판</h2>
       <div style="font-size:13px; color:var(--ink-muted); margin-bottom:6px;">
         퀴즈에서 1문제 맞힐 때마다 별이 쌓이고, 5개마다 스티커가 채워져요! (현재 <strong id="stickerCountText">0</strong>개)
       </div>
@@ -921,6 +1057,30 @@
       </div>
     </div>
   </section>
+</div>
+
+<!-- Name setup / edit modal -->
+<div class="modal-backdrop" id="nameModal" role="dialog" aria-modal="true" aria-labelledby="nameModalTitle" hidden>
+  <div class="modal-sheet">
+    <div class="modal-emoji" aria-hidden="true">漢</div>
+    <h2 id="nameModalTitle">누가 공부할까요?</h2>
+    <p class="modal-desc" id="nameModalDesc">이름을 넣으면 제목과 기록에 이름이 표시돼요. 나중에 언제든 바꿀 수 있어요.</p>
+    <form id="nameForm" novalidate autocomplete="off">
+      <label class="field">
+        <span class="field-label">아이 이름</span>
+        <input id="childNameInput" type="text" maxlength="12" placeholder="예: 민수, 지우" autocomplete="off" enterkeyhint="next">
+      </label>
+      <label class="field">
+        <span class="field-label">함께 하는 분 이름</span>
+        <input id="parentNameInput" type="text" maxlength="12" placeholder="예: 엄마, 아빠" autocomplete="off" enterkeyhint="done">
+      </label>
+      <p class="modal-hint">비워 두면 <strong>아이</strong> · <strong>엄마</strong>로 시작해요.</p>
+      <div class="modal-actions">
+        <button type="button" class="modal-btn" id="nameCancelBtn" hidden>취소</button>
+        <button type="submit" class="modal-btn modal-btn-primary" id="nameSubmitBtn">시작하기</button>
+      </div>
+    </form>
+  </div>
 </div>
 
 <script>
@@ -1013,7 +1173,55 @@ let currentWho = "shinwoo";
 let currentLevel = "7";
 let currentIdx = 0;
 
-function whoLabel() { return currentWho === "shinwoo" ? "신우" : "엄마"; }
+// Profile names (saved per device; existing study record keys stay unchanged)
+const PROFILE_KEY = "hanja7_profile_names";
+const DEFAULT_CHILD = "아이";
+const DEFAULT_PARENT = "엄마";
+let childName = DEFAULT_CHILD;
+let parentName = DEFAULT_PARENT;
+let hasSavedProfile = false;
+
+function cleanName(v) {
+  return String(v == null ? "" : v)
+    .replace(/[\u0000-\u001f\u007f]+/g, " ")
+    .replace(/\s+/g, " ")
+    .trim()
+    .slice(0, 12);
+}
+
+function loadProfile() {
+  try {
+    const raw = localStorage.getItem(PROFILE_KEY);
+    if (!raw) return false;
+    const data = JSON.parse(raw);
+    if (!data || typeof data !== "object") return false;
+    const c = cleanName(data.child);
+    const p = cleanName(data.parent);
+    if (!c && !p) return false;
+    childName = c || DEFAULT_CHILD;
+    parentName = p || DEFAULT_PARENT;
+    return true;
+  } catch (err) {
+    return false;
+  }
+}
+
+function saveProfile() {
+  try {
+    localStorage.setItem(PROFILE_KEY, JSON.stringify({ child: childName, parent: parentName }));
+  } catch (err) { /* storage unavailable: names still apply for this visit */ }
+}
+
+function applyNames() {
+  document.getElementById("appTitle").textContent = `${childName} & ${parentName} 한자 7급`;
+  document.getElementById("whoChildBtn").textContent = `${childName} 도전`;
+  document.getElementById("whoParentBtn").textContent = `${parentName} 도전`;
+  document.getElementById("infoRecordTitle").textContent = childName;
+  updateGlobalUI();
+  renderExam();
+}
+
+function whoLabel() { return currentWho === "shinwoo" ? childName : parentName; }
 
 // Helpers for per-person, per-item localStorage
 function keyPrefix() { return currentWho === "shinwoo" ? "" : "mom_"; }
@@ -1052,6 +1260,7 @@ function updateGlobalUI() {
   const stars = getStars();
   document.getElementById("starPill").textContent = `${whoLabel()} 별 ${stars}개`;
   document.getElementById("progLabel").textContent = `${whoLabel()} · 7급 신출 50자 도장`;
+  document.getElementById("stickerTitle").textContent = `${whoLabel()}의 반짝 스티커판`;
 
   const learned7 = HANJA_7.filter(item => isLearned(item[0])).length;
   document.getElementById("progText").textContent = `${learned7} / 50`;
@@ -1275,7 +1484,7 @@ document.getElementById("quizNextBtn").addEventListener("click", () => {
     document.getElementById("quizEnd").style.display = "block";
     document.getElementById("finalScore").textContent = `${quizCorrect} / ${quizQuestions.length}`;
     const msg = quizCorrect === quizQuestions.length
-      ? "만점!! 신우 한자 박사님이에요!"
+      ? `만점!! ${whoLabel()} 한자 박사님이에요!`
       : quizCorrect >= 7
         ? "합격선 돌파! 진짜 멋져요!"
         : "한 번 더 풀면 금방 다 맞힐 수 있어요!";
@@ -1458,11 +1667,69 @@ document.getElementById("examResetBtn").addEventListener("click", () => {
   window.scrollTo({ top: 0, behavior: "smooth" });
 });
 
+// Name setup / edit modal
+let nameModalMode = "setup";
+const nameModal = document.getElementById("nameModal");
+const nameForm = document.getElementById("nameForm");
+const childInput = document.getElementById("childNameInput");
+const parentInput = document.getElementById("parentNameInput");
+const nameCancelBtn = document.getElementById("nameCancelBtn");
+const nameSubmitBtn = document.getElementById("nameSubmitBtn");
+const nameModalTitle = document.getElementById("nameModalTitle");
+const nameModalDesc = document.getElementById("nameModalDesc");
+
+function openNameModal(mode) {
+  nameModalMode = mode;
+  if (mode === "edit") {
+    nameModalTitle.textContent = "이름 바꾸기";
+    nameModalDesc.textContent = "제목과 기록에 표시되는 이름을 바꿔요.";
+    nameSubmitBtn.textContent = "저장";
+    nameCancelBtn.hidden = false;
+    childInput.value = childName;
+    parentInput.value = parentName;
+  } else {
+    nameModalTitle.textContent = "누가 공부할까요?";
+    nameModalDesc.textContent = "이름을 넣으면 제목과 기록에 이름이 표시돼요. 나중에 언제든 바꿀 수 있어요.";
+    nameSubmitBtn.textContent = "시작하기";
+    nameCancelBtn.hidden = true;
+    childInput.value = "";
+    parentInput.value = "";
+  }
+  nameModal.hidden = false;
+  document.body.style.overflow = "hidden";
+  setTimeout(() => childInput.focus(), 30);
+}
+
+function closeNameModal() {
+  nameModal.hidden = true;
+  document.body.style.overflow = "";
+}
+
+document.getElementById("nameEditBtn").addEventListener("click", () => openNameModal("edit"));
+nameCancelBtn.addEventListener("click", closeNameModal);
+nameModal.addEventListener("click", (e) => {
+  if (e.target === nameModal && nameModalMode === "edit") closeNameModal();
+});
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape" && !nameModal.hidden && nameModalMode === "edit") closeNameModal();
+});
+nameForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  childName = cleanName(childInput.value) || DEFAULT_CHILD;
+  parentName = cleanName(parentInput.value) || DEFAULT_PARENT;
+  hasSavedProfile = true;
+  saveProfile();
+  closeNameModal();
+  applyNames();
+});
+
 // Initial render
-updateGlobalUI();
+hasSavedProfile = loadProfile();
+applyNames();
 renderStudyCard(false);
 renderGrid();
 renderExam();
+if (!hasSavedProfile) openNameModal("setup");
 </script>
 </body>
 </html>
