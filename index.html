@@ -75,15 +75,24 @@
     margin: 0 auto;
     padding: 16px 16px calc(92px + env(safe-area-inset-bottom));
   }
+  .credit-bar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    min-height: 26px;
+  }
   .made-by {
-    margin: 36px 0 0;
-    padding: 0 0 4px;
-    text-align: center;
+    min-width: 0;
     font-family: Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", sans-serif;
     font-size: 12px;
     font-weight: 500;
     letter-spacing: 0.03em;
     color: var(--ink-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
   }
 
   /* Header */
@@ -877,6 +886,10 @@
 </head>
 <body>
 <div class="app">
+  <div class="credit-bar">
+    <span class="made-by">Made by. Juwon &amp; sinwoo</span>
+    <button class="name-edit-btn" id="nameEditBtn" type="button">이름 변경</button>
+  </div>
   <header class="top-header">
     <div class="brand">
       <h1 id="appTitle">아이 &amp; 엄마 한자 7급</h1>
@@ -884,7 +897,6 @@
     </div>
     <div class="header-side">
       <div class="star-pill" id="starPill">별 0개</div>
-      <button class="name-edit-btn" id="nameEditBtn" type="button">이름 변경</button>
     </div>
   </header>
 
@@ -1067,8 +1079,6 @@
       </div>
     </div>
   </section>
-
-  <footer class="made-by">Made by. Juwon &amp; sinwoo</footer>
 </div>
 
 <!-- Name setup / edit modal -->
